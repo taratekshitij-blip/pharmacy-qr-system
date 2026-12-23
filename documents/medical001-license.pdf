@@ -1,0 +1,13 @@
+
+documents: [
+  {
+    title: "Drug Licence Certificate",
+    type: "PDF",
+    path: "documents/medical001-license.pdf"
+  },
+  {
+    title: "Medical Store Photo",
+    type: "Image",
+    path: "documents/medical001-shop.jpg"
+  }
+]

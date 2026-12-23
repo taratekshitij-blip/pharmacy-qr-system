@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pharmacy QR Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">+</span><span>Pharmacy QR Generator</span></div>
+    <a class="top-link" href="index.html">View public page</a>
+  </header>
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">LOCAL QR GENERATOR</p>
+      <h1>Generate pharmacy QR codes</h1>
+      <p>Select a pharmacy to create a QR code that opens its public profile.</p>
+    </section>
+    <section id="qr-list" class="qr-list"></section>
+    <p class="notice warning">This page is not password-protected. Do not publish private data here. For this starter version, use it only yourself and do not link it as a public navigation item.</p>
+  </main>
+  <footer>QR codes link to public pharmacy profiles.</footer>
+  <script src="data.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

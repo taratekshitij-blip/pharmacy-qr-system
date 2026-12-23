@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Public pharmacy information and approved licence documents.">
+  <title>Pharmacy Information</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">+</span><span>Pharmacy Information</span></div>
+    <span class="top-label">Digital profile</span>
+  </header>
+
+  <main class="container">
+    <section id="profile" class="panel" aria-live="polite">
+      <div class="loading">Loading pharmacy information…</div>
+    </section>
+    <p class="notice">Information and documents are provided by the pharmacy. This page is not a government verification service.</p>
+  </main>
+
+  <footer>© <span id="year"></span> Pharmacy Information Portal</footer>
+  <script src="data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/font/lucide.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
